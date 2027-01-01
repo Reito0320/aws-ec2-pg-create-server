@@ -25,10 +25,9 @@ npm start
 ## terminal / client toolで通信する
 
 terminalを開いて、curlコマンドで疎通を測ります。
-マネコンのEC2インスタンス情報から、パブリックipv4を取得して、埋め込んでください。
 
 ```Bash
-curl http://<データベースサーバーのパブリックipv4>:3000/api/users
+curl http://localhost:3000/api/users
 ```
 
 これで無事にデータが返却されたら、疎通完了です。
